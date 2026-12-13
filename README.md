@@ -14,7 +14,7 @@ It counts log levels, detects malformed entries, filters messages by severity, a
 - Detect malformed log entries.
 - Export reports to JSON.
 - Diagnostic logging with Python's `logging` module.
-- Automated tests with pytest. Test coverage: **XX%** (update this number).
+- Automated tests with pytest.
 - Continuous Integration with GitHub Actions.
 
 ## Requirements
